@@ -15,3 +15,6 @@ coverage.html
 .idea/
 *.iml
 .DS_Store
+
+# AI Agents
+.junie/
