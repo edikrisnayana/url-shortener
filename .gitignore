@@ -1,0 +1,24 @@
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.angular/cache/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# IDE and operating system files
+/.idea/*
+!/.idea/.gitignore
+*.iml
+.DS_Store
+Thumbs.db
